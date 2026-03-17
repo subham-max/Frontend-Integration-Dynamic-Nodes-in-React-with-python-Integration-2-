@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* React Flow Dark Theme Overrides */
+.react-flow__controls {
+  @apply !bg-[#1E293B] !border-[#334155] !shadow-lg !rounded-lg overflow-hidden;
+}
+
+.react-flow__controls-button {
+  @apply !bg-[#1E293B] !border-b !border-[#334155] hover:!bg-[#334155] transition-colors;
+}
+
+.react-flow__controls-button svg {
+  @apply !fill-gray-300;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
